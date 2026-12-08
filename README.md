@@ -94,4 +94,4 @@ npm run build      # Emit compiled JS and .d.ts declarations to dist/
 
 ## License
 
-MIT
+Apache-2.0
